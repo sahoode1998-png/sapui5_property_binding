@@ -1,0 +1,8 @@
+<mvc:View controllerName="sapui5propertybinding.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <Input value="{aModel>/name}"></Input>
+    <Input value="{bModel>/name}"></Input>
+    </Page>
+</mvc:View>
